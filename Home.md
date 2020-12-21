@@ -62,7 +62,7 @@ The prefix `qb` indicates the quest balloon processing.
 When creating an entry, use the prefix followed by "-huntingZoneId-templateId-" after the last "-", enter the effect ID, skill ID, or hp%.
 
 ### Options
-Ключ| Обязательный| Значения | Использование
+Key| Required| Values| Usage
 --- | --- | --- | ---
 type | Да | spawn, text, stop_timer, func | Определяет, какие действия будут произведены при вызове события.
 sub_type | Да(text), Возможно(spawn), Нет | message(text), notification(text), alert(text), warning(text), collection(spawn(default)), item(spawn), build_object(spawn) | Используется в сочетании с определенными типами.
