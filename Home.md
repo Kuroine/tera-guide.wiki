@@ -64,10 +64,10 @@ When creating an entry, use the prefix followed by "-huntingZoneId-templateId-" 
 ### Options
 Key| Required| Values| Usage
 --- | --- | --- | ---
-type | Да | spawn, text, stop_timer, func | Определяет, какие действия будут произведены при вызове события.
-sub_type | Да(text), Возможно(spawn), Нет | message(text), notification(text), alert(text), warning(text), collection(spawn(default)), item(spawn), build_object(spawn) | Используется в сочетании с определенными типами.
-id | Да(spawn, stop_timer), Нет | Уникальный идентификатор, который не используется нигде в файле. | Он используется для спавна объекта (item id), остановки вывода уведомления/текста в процессе. **НЕ ИСПОЛЬЗУЙТЕ 0 ДЛЯ ID НИ В КАКОМ СЛУЧАЕ!**
-delay | Нет | Задержка в миллисекундах | Создает таймер, который можно использовать для задержки ЛЮБОГО события.
+type | Yes | spawn, text, stop_timer, func | Determines what action(s) will be taken when the event is called
+sub_type | Yes(text), Maybe(spawn), No | message(text), notification(text), alert(text), warning(text), collection(spawn(default)), item(spawn), build_object(spawn) | Used in conjunction with certain types.
+id | Yes(spawn, sound, stop_timer), No | A unique identifier not used "anywhere" else in the file. | It's used for spawning item(the item id), stopping a notification/text in progress and id of a sound. **DO NOT USE 0 FOR THE ID IN ANY CASE!**
+delay | No | A delay in milliseconds | Creates a timer that can be used to delay ANY event.
 sub_delay | Да(spawn), Нет | Продолжительность существования в миллисекундах. | Используется при спавне объектов.
 distance | Возможно(spawn), Нет | Дистанция в единицах (1 метр = 25 ед.) | Используется при спавне (насколько далеко будет размещено относительно босса).
 offset | Возможно(spawn), Нет | [-PI, PI] | Используется при спавне (угол смещения относительно босса). **используйте это или pos**
