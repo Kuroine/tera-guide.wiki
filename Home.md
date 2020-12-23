@@ -68,16 +68,15 @@ type | Yes | spawn, text, stop_timer, func | Determines what action(s) will be t
 sub_type | Yes(text), Maybe(spawn), No | message(text), notification(text), alert(text), warning(text), collection(spawn(default)), item(spawn), build_object(spawn) | Used in conjunction with certain types.
 id | Yes(spawn, sound, stop_timer), No | A unique identifier not used "anywhere" else in the file. | It's used for spawning item(the item id), stopping a notification/text in progress and id of a sound. **DO NOT USE 0 FOR THE ID IN ANY CASE!**
 delay | No | A delay in milliseconds | Creates a timer that can be used to delay ANY event.
-sub_delay | Да(spawn), Нет | Продолжительность существования в миллисекундах. | Используется при спавне объектов.
-distance | Возможно(spawn), Нет | Дистанция в единицах (1 метр = 25 ед.) | Используется при спавне (насколько далеко будет размещено относительно босса).
-offset | Возможно(spawn), Нет | [-PI, PI] | Используется при спавне (угол смещения относительно босса). **используйте это или pos**
-pos | Возможно(spawn), Нет| {x, y, z} | Используется при спавне (указание координат на карте). **используйте это или offset**
-message | Да(text), Нет | Текст, который вы хотите отобразить при выполнении записи. | Используйте с типом **text**.
-func | Да(func), Нет | Функция, которая должна вызываться при выполнении записи. | Вызов будет передан указанной функции с параметрами события, из которого оно было вызвано, такими как: сущность обработчиков (handlers), сущность объекта босса (entity), сущность события (event) и сущности модуля (dispatch).
-class_position | Нет | tank, dps, heal, priest, mystic, lancer | Если это используется, событие будет выполняться только для указанного игрового класса.
-
-## Основные объекты маркеров
-id | Название
+sub_delay | Yes (spawn), No | How long in milliseconds before it acts upon it. | Used with spawning items
+distance | Maybe(spawn), No | Distance in units(1meter = 25 units) | Used when spawning something. (How far away it'll be spawned from the boss)
+offset | Maybe(spawn), No| [-PI, PI] | Used when spawning something. (How it will be spawned in relation to the boss) **use this or pos**
+pos | Maybe(spawn), No {x, y, z} | Used when spawning something. (The location on the map) **use this or offset**
+message | Yes(text), No | The text you wish to display when it gets triggered. | Use with type **text**.
+func | Yes(func), No | A function which should get called when an entry is called. | The callback will get passed the function handlers(spawn, text, sound, stop_timer, func) in a object, the event it was called from, what entity information that triggered the event and the dispatch.
+class_position | No | tank, dps, heal, priest, mystic, lancer | If used, the event will only be executed for the specified game class.
+## Basic marker objects
+id | Name
 -- | --
 553 | Цилиндр с циазмами
 912 | Яйцо страуса
