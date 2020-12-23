@@ -88,8 +88,8 @@ id | Name
 
 ![](http://dev.hsdn.org/git/items.png)
 
-## Объекты маркеров подсветки
-id | Название | Свечение
+## Highlight marker objects
+id | Name | Glow
 -- | -- | --
 89542 | Диск уничтожения | Синий столб
 89543 | Диск уничтожения | Фиолетовый столб
@@ -99,6 +99,6 @@ id | Название | Свечение
 
 ![](http://dev.hsdn.org/git/items_markers4.png?01)
 
-## Список идентификаторов данжей
+## Dungeon ID List
 https://teralore.com/ru/instances/  
 https://teralore.com/en/instances/
