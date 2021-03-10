@@ -78,24 +78,24 @@ class_position | No | tank, dps, heal, priest, mystic, lancer | If used, the eve
 ## Basic marker objects
 id | Name
 -- | --
-553 | Цилиндр с циазмами
-912 | Яйцо страуса
-445 | Эфра
-537 | Мутировавший гриб
-413 | Сладкий сеноцвет
-476 | Лазурный осколок
-548 | Отражающий корень
+553 | Cylinder with cyasmas
+912 | Ostrich egg
+445 | Ephriam
+537 | Mutated Mushroom
+413 | Sweet Hay
+476 | Azure Shard
+548 | Reflective Root
 
 ![](http://dev.hsdn.org/git/items.png)
 
 ## Highlight marker objects
 id | Name | Glow
 -- | -- | --
-89542 | Диск уничтожения | Синий столб
-89543 | Диск уничтожения | Фиолетовый столб
-206960 | Ящик с дыханием мира | Красный столб
-110684 | Исключительное Парные клинки | Синий столб (без надписи)
-88704 | Памятная монета Велики | Высокий столб
+89542 | Disc of Destruction | Blue Pillar
+89543 | Disc of Destruction | Purple Pillar
+206960 | Peace Breath Box | Red Pillar
+110684 | Exceptional Twin Blades | Blue Pillar (Unlabeled)
+88704 | Commemorative Coin Velika | High Pillar
 
 ![](http://dev.hsdn.org/git/items_markers4.png?01)
 
