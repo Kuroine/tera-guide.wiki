@@ -45,15 +45,6 @@ So now to create actions, enable the debug option and register the attacks / eff
 ### Key Naming
 The prefix indicates the agent to handle the effect. However, apart from that, there are subtypes for effects.
 
-##Guide Types (Skill ID Ranges)
-There are several types of boss skill ID formatting designed to make scripting easier. For example, if you want all boss skills to take the state of his rage, you can specify the type SP, after which an additional number will be added at the beginning of the identifier, indicating the status of the boss. Below is a table with a description of all types.
-
-Type | Skill ID ranges | Explanation
-| --- | --- | --- |
-SP | 1000-1999 2000-2999 3000-3999 | Processing skills in a state of rage (2000-2999) and without rage (1000-1999), as well as processing of special skills.
-ES | 100-299 3000-3999 | Processing skills regardless to the state of rage, as well as processing special skills.
-NIL | 100-399 | Processing skills regardless to the state of rage.
-
 Subtype | Description
 --- | ---
 m | The effect was put on you by a mob. (m = mob)
@@ -69,6 +60,15 @@ The prefix `dm` indicates dungeon message processing.
 The prefix `qb` indicates the quest balloon processing.
 
 When creating an entry, use the prefix followed by "-huntingZoneId-templateId-" after the last "-", enter the effect ID, skill ID, or hp%.
+
+##Guide Types (Skill ID Ranges)
+There are several types of boss skill ID formatting designed to make scripting easier. For example, if you want all boss skills to take the state of his rage, you can specify the type SP, after which an additional number will be added at the beginning of the identifier, indicating the status of the boss. Below is a table with a description of all types.
+
+Type | Skill ID ranges | Explanation
+| --- | --- | --- |
+SP | 1000-1999 2000-2999 3000-3999 | Processing skills in a state of rage (2000-2999) and without rage (1000-1999), as well as processing of special skills.
+ES | 100-299 3000-3999 | Processing skills regardless to the state of rage, as well as processing special skills.
+NIL | 100-399 | Processing skills regardless to the state of rage.
 
 ### Options
 Key| Required| Values| Usage
