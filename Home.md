@@ -61,7 +61,7 @@ The prefix `qb` indicates the quest balloon processing.
 
 When creating an entry, use the prefix followed by "-huntingZoneId-templateId-" after the last "-", enter the effect ID, skill ID, or hp%.
 
-##Guide Types (Skill ID Ranges)
+### Guide Types (Skill ID Ranges)
 There are several types of boss skill ID formatting designed to make scripting easier. For example, if you want all boss skills to take the state of his rage, you can specify the type SP, after which an additional number will be added at the beginning of the identifier, indicating the status of the boss. Below is a table with a description of all types.
 
 Type | Skill ID ranges | Explanation
