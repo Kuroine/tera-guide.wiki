@@ -9,7 +9,7 @@ guide&nbsp;debug&nbsp;skill | On off. displaying information about the skills of
 guide&nbsp;debug&nbsp;boss | On off. displaying information about the boss.
 guide&nbsp;debug&nbsp;dm | On off. displaying Dungeon Message information.
 guide&nbsp;debug&nbsp;qb | On off. Quest Balloon information display.
-guide&nbsp;debug debug | On off. output**all** debug information (the above options are ignored).
+guide&nbsp;debug debug | On off. output **all** debug information (the above options are ignored).
 guide&nbsp;debug&nbsp;chat | On off. outputting debug information to the Proxy chat in the game.
 guide&nbsp;debug&nbsp;status | Display the status of all debug mode settings.
 
